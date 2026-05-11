@@ -25,4 +25,7 @@ yarn-error.log*
 .idea
 .vscode
 
+# Claude Code local config (never version local agent settings)
+.claude/settings.local.json
+
 # .env
