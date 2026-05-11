@@ -1,7 +1,6 @@
 # Ignore in all directories
 **/.DS_Store
-#**/.env
-**/.env.example
+**/.env
 **/node_modules
 **/prompts_master.md
 
@@ -27,5 +26,3 @@ yarn-error.log*
 
 # Claude Code local config (never version local agent settings)
 .claude/settings.local.json
-
-# .env
